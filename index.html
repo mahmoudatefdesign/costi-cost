@@ -245,6 +245,8 @@ html[data-mode="ar"] [data-en]{display:none}
 .nav-in{max-width:1220px;margin:0 auto;padding:0 28px;height:72px;display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:12px}
 .brand-b{width:38px;height:38px;background:var(--green);color:var(--accent-on);font:600 18px 'Fraunces',serif;border-radius:4px;display:grid;place-items:center;transition-property:transform;transition-duration:.35s;transition-timing-function:var(--spring)}
+.brand-b.brand-logo{background:none;padding:0;border-radius:0}
+.brand-logo img{display:block;width:38px;height:38px;border-radius:4px}
 .brand:hover .brand-b{transform:rotate(-7deg) scale(1.08)}
 .brand-t{font:700 9.5px/1.5 'IBM Plex Mono',monospace;letter-spacing:.22em}
 .nav-links{display:flex;gap:24px;margin-left:8px}
@@ -921,7 +923,7 @@ html:not(.js) .wpane .sr{opacity:1;transform:none;animation:none}
 <header class="nav" id="nav">
   <div class="nav-in">
     <a class="brand" href="#top" aria-label="F&amp;B Cost Control — home">
-      <span class="brand-b">F</span>
+      <span class="brand-b brand-logo"><img src="logo-h.png" alt="Costi Cost" width="38" height="38" decoding="async"></span>
       <span class="brand-t">F&amp;B COST<br>CONTROL</span>
     </a>
     <nav class="nav-links" aria-label="Main">
@@ -1814,7 +1816,7 @@ html:not(.js) .wpane .sr{opacity:1;transform:none;animation:none}
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
-      <a class="brand" href="#top"><span class="brand-b">F</span><span class="brand-t">F&amp;B COST<br>CONTROL</span></a>
+      <a class="brand" href="#top"><span class="brand-b brand-logo"><img src="logo-h.png" alt="Costi Cost" width="38" height="38" decoding="async"></span><span class="brand-t">F&amp;B COST<br>CONTROL</span></a>
       <nav class="foot-nav" aria-label="Footer">
         <a href="#problem">Problem</a><a href="#solution">Solution</a><a href="#system">System</a>
         <a href="#workbooks">Workbooks</a><a href="#pricing">Pricing</a><a href="https://costicost.gumroad.com/" target="_blank" rel="noopener">Store</a><a href="mailto:costicost.official@gmail.com">Email</a>
@@ -1910,7 +1912,7 @@ setTimeout(function(){
   },{passive:true});
   /* progress — random-weighted ticks, feels like real work */
   var val=0,mi=-1,fin=false;
-  var MSG=['CALCULATING PORTION COSTS','RECONCILING SUPPLIER INVOICES','TRACKING YIELD VARIANCE','INDEXING 80 SHEETS','PRICING AGAINST MARKET','BALANCING THE LEDGER'];
+  var MSG=['CALCULATING PORTION COSTS','RECONCILING SUPPLIER INVOICES','TRACKING YIELD VARIANCE','INDEXING WORKBOOKS','PRICING AGAINST MARKET','BALANCING THE LEDGER'];
   function setMsg(t){if(!msgEl)return;msgEl.classList.add('sw');setTimeout(function(){msgEl.textContent=t;msgEl.classList.remove('sw')},150)}
   function show(v){
     v=Math.max(0,Math.min(100,Math.round(v)));
